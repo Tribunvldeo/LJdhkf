@@ -9,14 +9,14 @@
 
 <style>
 :root{
---bg:#140810;
---panel:#210d1a;
---card:#2e1325;
---text:#fdf2f8;
---muted:#d4a5bf;
---accent:#ec4899;
---accent-hover:#db2777;
---secondary:#f472b6;
+--bg:#0b0917;
+--panel:#151129;
+--card:#1f193b;
+--text:#f8f7ff;
+--muted:#b4add6;
+--accent:#8b5cf6;
+--accent-hover:#7c3aed;
+--secondary:#f43f5e;
 }
 *{box-sizing:border-box}
 body{
@@ -27,7 +27,7 @@ font-family:Arial,sans-serif;
 a{text-decoration:none;color:inherit}
 header{
 background:var(--panel);
-border-bottom:1px solid rgba(236,72,153,0.25);
+border-bottom:1px solid rgba(139,92,246,0.28);
 position:sticky;top:0;z-index:20;
 }
 .topbar{
@@ -38,21 +38,21 @@ justify-content:space-between;flex-wrap:wrap;gap:15px;
 .logo{font-size:23px;font-weight:bold;letter-spacing:0.5px}
 .logo span{color:var(--accent)}
 nav{display:flex;gap:18px;flex-wrap:wrap}
-nav a{font-size:13px;color:#f9a8d4;transition:.2s;font-weight:500}
+nav a{font-size:13px;color:#dcd6ff;transition:.2s;font-weight:500}
 nav a:hover{color:var(--accent)}
 .search-wrap{
 max-width:1200px;margin:auto;padding:0 15px 14px;
 }
 .search{
 width:100%;padding:13px;
-border:1px solid rgba(236,72,153,0.35);
+border:1px solid rgba(139,92,246,0.4);
 background:var(--card);color:white;
 border-radius:7px;font-size:14px;outline:none;
 transition:.2s;
 }
 .search:focus{
 border-color:var(--accent);
-box-shadow:0 0 0 2px rgba(236,72,153,0.3);
+box-shadow:0 0 0 2px rgba(139,92,246,0.35);
 }
 .container{
 max-width:1200px;margin:auto;padding:18px 15px;
@@ -64,8 +64,8 @@ padding:5px 0 18px;scrollbar-width:none;
 .category a{
 white-space:nowrap;background:var(--panel);
 padding:10px 15px;border-radius:5px;
-font-size:13px;color:#f9a8d4;
-border:1px solid rgba(236,72,153,0.15);
+font-size:13px;color:#dcd6ff;
+border:1px solid rgba(139,92,246,0.2);
 transition:.2s;
 }
 .category a.active,.category a:hover{
@@ -87,11 +87,11 @@ gap:16px;
 .video-card{
 background:var(--card);border-radius:8px;
 overflow:hidden;cursor:pointer;transition:.2s;
-border:1px solid rgba(236,72,153,0.18);
+border:1px solid rgba(139,92,246,0.22);
 }
 .video-card:hover{
 transform:translateY(-4px);
-box-shadow:0 10px 20px rgba(236,72,153,0.2);
+box-shadow:0 10px 22px rgba(139,92,246,0.24);
 border-color:var(--accent);
 }
 .thumbnail{
@@ -104,11 +104,11 @@ width:100%;height:100%;object-fit:cover;
 .play-icon{
 position:absolute;left:50%;top:50%;
 transform:translate(-50%,-50%);
-background:rgba(236,72,153,0.9);border-radius:50%;
+background:rgba(139,92,246,0.92);border-radius:50%;
 width:48px;height:48px;
 display:grid;place-items:center;
 font-size:21px;color:#ffffff;
-box-shadow:0 0 12px rgba(236,72,153,0.55);
+box-shadow:0 0 14px rgba(139,92,246,0.6);
 }
 .video-info{padding:12px}
 .video-info h3{
@@ -119,7 +119,7 @@ font-size:11px;color:var(--muted);margin:0;
 }
 .tag{
 display:inline-block;font-size:10px;color:#ffffff;
-background:var(--accent);padding:4px 7px;
+background:var(--secondary);padding:4px 7px;
 border-radius:4px;margin-top:8px;font-weight:bold;
 }
 
@@ -134,8 +134,8 @@ flex-wrap:wrap;
 }
 .page-btn{
 background:var(--panel);
-border:1px solid rgba(236,72,153,0.3);
-color:#f9a8d4;
+border:1px solid rgba(139,92,246,0.35);
+color:#dcd6ff;
 padding:8px 14px;
 border-radius:6px;
 cursor:pointer;
@@ -159,22 +159,22 @@ cursor:not-allowed;
 }
 .page-btn:disabled:hover{
 background:var(--panel);
-color:#f9a8d4;
-border-color:rgba(236,72,153,0.3);
+color:#dcd6ff;
+border-color:rgba(139,92,246,0.35);
 }
 
 .popular{
 margin-top:35px;background:var(--panel);
 padding:16px;border-radius:8px;
-border:1px solid rgba(236,72,153,0.22);
+border:1px solid rgba(139,92,246,0.25);
 }
 .popular-item{
 display:flex;align-items:center;gap:12px;
-padding:10px 0;border-bottom:1px solid rgba(236,72,153,0.15);
+padding:10px 0;border-bottom:1px solid rgba(139,92,246,0.16);
 cursor:pointer;transition:.2s;
 }
 .popular-item:hover{
-background:rgba(236,72,153,0.08);
+background:rgba(139,92,246,0.1);
 }
 .popular-item img{
 width:90px;height:58px;object-fit:cover;
@@ -184,16 +184,16 @@ border-radius:4px;
 .popular-item small{color:var(--muted)}
 footer{
 margin-top:35px;padding:25px 15px;
-background:#0c0409;text-align:center;
+background:#06050d;text-align:center;
 color:var(--muted);font-size:12px;
-border-top:1px solid rgba(236,72,153,0.2);
+border-top:1px solid rgba(139,92,246,0.22);
 }
 .theme-buttons{
 display:flex;gap:8px;flex-wrap:wrap;margin:15px 0;
 }
 .theme-buttons button{
-border:1px solid rgba(236,72,153,0.25);padding:8px 13px;border-radius:5px;
-cursor:pointer;background:var(--panel);color:#fbcfe8;
+border:1px solid rgba(139,92,246,0.3);padding:8px 13px;border-radius:5px;
+cursor:pointer;background:var(--panel);color:#e9e5ff;
 font-weight:500;transition:.2s;
 }
 .theme-buttons button:hover{
@@ -220,7 +220,7 @@ background:var(--accent-hover);
 .player-box{
 width:100%;background:#000;
 border-radius:8px;overflow:hidden;
-position:relative;box-shadow:0 10px 25px rgba(0,0,0,0.5);
+position:relative;box-shadow:0 10px 25px rgba(0,0,0,0.55);
 }
 .player-frame{
 width:100%;aspect-ratio:16/9;
@@ -235,7 +235,7 @@ margin-bottom:15px;
 }
 .push-area{
 margin:18px 0;padding:15px;
-border:1px solid rgba(236,72,153,0.22);
+border:1px solid rgba(139,92,246,0.25);
 background:var(--panel);
 border-radius:7px;
 }
@@ -255,7 +255,7 @@ width: 340px;
 background: var(--panel);
 border: 1px solid var(--accent);
 border-radius: 8px;
-box-shadow: 0 10px 30px rgba(0,0,0,0.8);
+box-shadow: 0 10px 30px rgba(0,0,0,0.85);
 z-index: 99;
 display: none;
 cursor: pointer;
@@ -366,9 +366,9 @@ oninput="searchVideos()">
 </div>
 
 <div class="theme-buttons">
-<button onclick="setTheme('#140810','#ec4899')">Default (Pink)</button>
-<button onclick="setTheme('#1f0714','#f43f5e')">Rose Pink</button>
-<button onclick="setTheme('#18091c','#d946ef')">Neon Magenta</button>
+<button onclick="setTheme('#0b0917','#8b5cf6')">Default (Violet)</button>
+<button onclick="setTheme('#160814','#ec4899')">Rose Pink</button>
+<button onclick="setTheme('#071521','#06b6d4')">Cyber Cyan</button>
 <button onclick="setTheme('#061c14','#10b981')">Emerald Green</button>
 <button onclick="setTheme('#1c1305','#f59e0b')">Warm Amber</button>
 </div>
@@ -450,19 +450,19 @@ Video Title
 
 <script>
 // =====================================
-// DATABASE VIDEO (Diperbarui dengan link gambar & video baru)
+// DATABASE VIDEO (Diperbarui dengan link video baru)
 // =====================================
 const videos = [
-{title:"adik ipar dengan gaya bebasnya", category:"Hits", image:"https://i.ibb.co.com/Ng9cFmyf/c468e57cdfe0432df33902f9f83c01e2.jpg", video:"https://playmogo.com/e/3ekxvssyk2yj", popular:true},
-{title:"gadis sma viral", category:"Stories", image:"https://i.ibb.co.com/Txp1dGjJ/5f5c9edaf699a7fcbae42877dba3a0ad.jpg", video:"https://playmogo.com/e/tfkloihcub74", popular:true},
-{title:"diam tapi mematikan", category:"Pictures", image:"https://i.ibb.co.com/ZpKxfMjx/051388c9aff28166fbd8f766d4846436.jpg", video:"https://playmogo.com/e/zkl1g3ab0gsi"},
-{title:"samping rumah sangat menggoda", category:"Live", image:"https://i.ibb.co.com/K3RfKd8/79e23c914cdf103e9021ed9fa2253fe3.jpg", video:"https://playmogo.com/e/unb3j90ewy6z"},
-{title:"Dibiki lemas sama om", category:"Movies", image:"https://i.ibb.co.com/HDyHmGct/0cee7db2847adf65284f88de14ad9b98.jpg", video:"https://playmogo.com/e/e5yy7bixtbtq", popular:true},
-{title:"suasananya berubah jadi tegang", category:"Series", image:"https://i.ibb.co.com/mFMsTsgV/deb8382727115e834c13e819f9754551.jpg", video:"https://playmogo.com/e/c304arwbktmt"},
-{title:"desahannya bikin kangen", category:"Stories", image:"https://i.ibb.co.com/ZzQzzwvM/9442d8986f6f3624802936d88bb2a10d.jpg", video:"https://playmogo.com/e/34xujioloyuj"},
-{title:"abg jaman sekarang", category:"Anime", image:"https://i.ibb.co.com/Zpj0WHj0/7e2bb4a4531aaa25d44b70e08a13552b.jpg", video:"https://playmogo.com/e/wzmzbplpkfj7"},
-{title:"pesona malam hari", category:"Comedy", image:"https://i.ibb.co.com/zVNHpLCS/71df43b0d51b66929ad794da44c3f4f9.jpg", video:"https://playmogo.com/e/uc8x7ux368fz"},
-{title:"pesona tambahan terbaru", category:"Hits", image:"https://i.ibb.co.com/JwYR1W6F/e8f727947acc2ec06a2010259a1d17d6.jpg", video:"https://playmogo.com/e/jimunqekj8oz", popular:true}
+{title:"adik ipar dengan gaya bebasnya", category:"Hits", image:"https://i.ibb.co.com/Ng9cFmyf/c468e57cdfe0432df33902f9f83c01e2.jpg", video:"https://vidara.to/e/4oJfT7rSTbguT", popular:true},
+{title:"gadis sma viral", category:"Stories", image:"https://i.ibb.co.com/Txp1dGjJ/5f5c9edaf699a7fcbae42877dba3a0ad.jpg", video:"https://vidara.to/e/CN1r2Bbduo7db", popular:true},
+{title:"diam tapi mematikan", category:"Pictures", image:"https://i.ibb.co.com/ZpKxfMjx/051388c9aff28166fbd8f766d4846436.jpg", video:"https://vidara.to/e/sNO2oO7MfMlAn"},
+{title:"samping rumah sangat menggoda", category:"Live", image:"https://i.ibb.co.com/K3RfKd8/79e23c914cdf103e9021ed9fa2253fe3.jpg", video:"https://vidara.to/e/DR5V73Fl7tPuY"},
+{title:"Dibiki lemas sama om", category:"Movies", image:"https://i.ibb.co.com/HDyHmGct/0cee7db2847adf65284f88de14ad9b98.jpg", video:"https://vidara.to/e/exsQpgAKc2TEF", popular:true},
+{title:"suasananya berubah jadi tegang", category:"Series", image:"https://i.ibb.co.com/mFMsTsgV/deb8382727115e834c13e819f9754551.jpg", video:"https://vidara.to/e/tjXsn2nFzppcH"},
+{title:"desahannya bikin kangen", category:"Stories", image:"https://i.ibb.co.com/ZzQzzwvM/9442d8986f6f3624802936d88bb2a10d.jpg", video:"https://vidara.to/e/7LMU3D5ywMguy"},
+{title:"abg jaman sekarang", category:"Anime", image:"https://i.ibb.co.com/Zpj0WHj0/7e2bb4a4531aaa25d44b70e08a13552b.jpg", video:"https://vidara.to/e/xQcMRwQo8k2Hx"},
+{title:"pesona malam hari", category:"Comedy", image:"https://i.ibb.co.com/zVNHpLCS/71df43b0d51b66929ad794da44c3f4f9.jpg", video:"https://vidara.to/e/lJIogCfRfPzvw"},
+{title:"pesona tambahan terbaru", category:"Hits", image:"https://i.ibb.co.com/JwYR1W6F/e8f727947acc2ec06a2010259a1d17d6.jpg", video:"https://vidara.to/e/etUB1QOfuqEii", popular:true}
 ];
 
 // =====================================
